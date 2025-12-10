@@ -9,4 +9,13 @@ function ajouterTache() {
         DocumentFragment.getElementById("taskList").appendchild(li);
         inputvalue="";
     }
+function activerSuppressionTache(){
+    const liste = document.getElementById("taskList");
+    liste.addEventListener("click",function(event) {
+        const elementClique=event.target;
+        if(elementClique.tagName==="LI"){
+            elemrntClique.remove(); //supprimer la tache cliquée
+        }
+    });
+}
 }
